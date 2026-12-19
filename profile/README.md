@@ -1,8 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="images/trilium-logo-dark.svg">
-    <img src="images/trilium-logo-light.svg" alt="Trilium" width="320">
-  </picture>
+  <img src="images/trilium-icone.svg" alt="Trilium" width="96">
 </p>
 
 <p align="center"><strong>Trilium Studio</strong></p>
